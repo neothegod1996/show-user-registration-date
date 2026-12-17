@@ -1,0 +1,11 @@
+msgid ""
+msgstr "Project-Id-Version: Show User Registration Date 1.0.1\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\n"
+
+msgid "Display a localized user registration date in the Users table."
+msgstr ""
+
+msgid "Registration date"
+msgstr ""
+
+msgid "Show User Registration Date"
+msgstr ""
